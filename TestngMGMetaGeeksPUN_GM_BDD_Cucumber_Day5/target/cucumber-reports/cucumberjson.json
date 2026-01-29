@@ -1,0 +1,98 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "line": 3,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 15579173500,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "the user must be in chrome browser",
+            "match": {
+              "location": "stepDefinationsFile.SignUpDef.setup()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-01-29T05:05:52.289Z",
+        "line": 7,
+        "name": "Validate signup using Excel data",
+        "description": "",
+        "id": "to-perform-signup;validate-signup-using-excel-data",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 3861344900,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "The user in the signup page",
+            "match": {
+              "location": "stepDefinationsFile.SignUpDef.signup_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 5142825900,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "The user enters signup details from excel",
+            "match": {
+              "location": "stepDefinationsFile.SignUpDef.enterSignupDetailsFromExcel()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 40014505400,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "The user click on i am not a robot",
+            "match": {
+              "location": "stepDefinationsFile.SignUpDef.clickRobot()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 4348438500,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "The user click on continue",
+            "match": {
+              "location": "stepDefinationsFile.SignUpDef.clickContinue()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@tag1"
+          }
+        ]
+      }
+    ],
+    "name": "To perform SignUp",
+    "description": "",
+    "id": "to-perform-signup",
+    "keyword": "Feature",
+    "uri": "file:src/test/java/FeaturesFile/features.feature",
+    "tags": []
+  }
+]
